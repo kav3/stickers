@@ -1,0 +1,94 @@
+{
+  "name": "kav3 stickers",
+  "version": 1,
+  "stickers": [
+    {
+      "name": "blue monster",
+      "path": "monsters/blue.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "blue",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "green monster",
+      "path": "monsters/green.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "green",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "light monster",
+      "path": "monsters/light.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "light",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "orange monster",
+      "path": "monsters/orange.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "orange",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "pink monster",
+      "path": "monsters/pink.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "pink",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "purple monster",
+      "path": "monsters/purple.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "purple",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "red monster",
+      "path": "monsters/red.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "red",
+        "monster",
+        "creature"
+      ]
+    },
+    {
+      "name": "yellow monster",
+      "path": "monsters/yellow.png",
+      "folder": "monsters",
+      "tags": [
+        "monsters",
+        "yellow",
+        "monster",
+        "creature"
+      ]
+    }
+  ]
+}

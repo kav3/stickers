@@ -3,6 +3,139 @@
   "version": 1,
   "stickers": [
     {
+      "name": "bicolor cat",
+      "path": "cats/bicolor.png",
+      "folder": "cats",
+      "tags": [
+        "cats",
+        "bicolor",
+        "cat",
+        "kitten",
+        "pet",
+        "animal"
+      ]
+    },
+    {
+      "name": "orange cat",
+      "path": "cats/orange.png",
+      "folder": "cats",
+      "tags": [
+        "cats",
+        "orange",
+        "cat",
+        "kitten",
+        "pet",
+        "animal"
+      ]
+    },
+    {
+      "name": "ragdoll cat",
+      "path": "cats/ragdoll.png",
+      "folder": "cats",
+      "tags": [
+        "cats",
+        "ragdoll",
+        "cat",
+        "kitten",
+        "pet",
+        "animal"
+      ]
+    },
+    {
+      "name": "bell",
+      "path": "christmas/bell.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "bell",
+        "holiday",
+        "jingle"
+      ]
+    },
+    {
+      "name": "elf",
+      "path": "christmas/elf.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "elf",
+        "holiday",
+        "santa"
+      ]
+    },
+    {
+      "name": "gingerbread",
+      "path": "christmas/gingerbread.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "gingerbread",
+        "cookie",
+        "holiday",
+        "sweet"
+      ]
+    },
+    {
+      "name": "santa",
+      "path": "christmas/santa.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "santa",
+        "claus",
+        "holiday",
+        "presents"
+      ]
+    },
+    {
+      "name": "suck",
+      "path": "christmas/suck.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "suck",
+        "holiday"
+      ]
+    },
+    {
+      "name": "tree",
+      "path": "christmas/tree.png",
+      "folder": "christmas",
+      "tags": [
+        "christmas",
+        "tree",
+        "holiday",
+        "pine",
+        "decorations"
+      ]
+    },
+    {
+      "name": "beagle",
+      "path": "dogs/beagle.png",
+      "folder": "dogs",
+      "tags": [
+        "dogs",
+        "beagle",
+        "dog",
+        "puppy",
+        "pet",
+        "animal"
+      ]
+    },
+    {
+      "name": "pomeranian",
+      "path": "dogs/pomeranian.png",
+      "folder": "dogs",
+      "tags": [
+        "dogs",
+        "pomeranian",
+        "dog",
+        "puppy",
+        "pet",
+        "animal"
+      ]
+    },
+    {
       "name": "blue monster",
       "path": "monsters/blue.png",
       "folder": "monsters",

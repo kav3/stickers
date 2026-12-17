@@ -4,7 +4,7 @@
   "stickers": [
     {
       "name": "cursor",
-      "path": "arrows/Firefly (4).png",
+      "path": "arrows/cursor.png",
       "folder": "arrows",
       "tags": [
         "arrows",
@@ -17,7 +17,7 @@
     },
     {
       "name": "wavy arrow",
-      "path": "arrows/Firefly (5).png",
+      "path": "arrows/arrow.png",
       "folder": "arrows",
       "tags": [
         "arrows",
@@ -30,7 +30,7 @@
     },
     {
       "name": "cupid heart",
-      "path": "arrows/Firefly (6).png",
+      "path": "arrows/heart.png",
       "folder": "arrows",
       "tags": [
         "arrows",

@@ -3,6 +3,45 @@
   "version": 1,
   "stickers": [
     {
+      "name": "cursor",
+      "path": "arrows/Firefly (4).png",
+      "folder": "arrows",
+      "tags": [
+        "arrows",
+        "cursor",
+        "pointer",
+        "mouse",
+        "click",
+        "blue"
+      ]
+    },
+    {
+      "name": "wavy arrow",
+      "path": "arrows/Firefly (5).png",
+      "folder": "arrows",
+      "tags": [
+        "arrows",
+        "arrow",
+        "wavy",
+        "squiggle",
+        "up",
+        "pink"
+      ]
+    },
+    {
+      "name": "cupid heart",
+      "path": "arrows/Firefly (6).png",
+      "folder": "arrows",
+      "tags": [
+        "arrows",
+        "heart",
+        "cupid",
+        "love",
+        "arrow",
+        "valentine"
+      ]
+    },
+    {
       "name": "bicolor cat",
       "path": "cats/bicolor.png",
       "folder": "cats",
